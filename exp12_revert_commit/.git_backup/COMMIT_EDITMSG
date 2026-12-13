@@ -1,0 +1,11 @@
+Revert "fix:faulty bug patch"
+
+This reverts commit da60251bd2f478911b3de61b70c0298fee186224.
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Changes to be committed:
+#	modified:   app.js
+#

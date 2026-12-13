@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 e3a9248743a4541d66bb26cfd89fd56271e4b088 FalguniNaik <falguninaik187@gmail.com> 1797096321 +0530	commit (initial): feat:stable production code
+e3a9248743a4541d66bb26cfd89fd56271e4b088 da60251bd2f478911b3de61b70c0298fee186224 FalguniNaik <falguninaik187@gmail.com> 1797096369 +0530	commit: fix:faulty bug patch
+da60251bd2f478911b3de61b70c0298fee186224 cd5f86728c8c9b0db22d374a66e4d48174a97e4d FalguniNaik <falguninaik187@gmail.com> 1797096393 +0530	revert: Revert "fix:faulty bug patch"

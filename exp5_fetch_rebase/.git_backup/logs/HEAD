@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 20699b4935e6d4c81e83a72efe291bdf3c9e51bb FalguniNaik <falguninaik187@gmail.com> 1797165469 +0530	commit (initial): Initial commit A
+20699b4935e6d4c81e83a72efe291bdf3c9e51bb 280b71d0e9df0babd4282ffc177eb729bf10da8c FalguniNaik <falguninaik187@gmail.com> 1797166057 +0530	commit: Add local developer code with D commit
+280b71d0e9df0babd4282ffc177eb729bf10da8c f2c726f65177a20c5b971dd7d52839af47f2962d FalguniNaik <falguninaik187@gmail.com> 1797166110 +0530	rebase (start): checkout origin/master
