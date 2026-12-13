@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 0355f1bb72d5ee5eafc26c00b8d03b41620134a4 chaitrali <chaitrali760@gmail.com> 1797171020 +0530	commit (initial): base commit : add app.txt
+0355f1bb72d5ee5eafc26c00b8d03b41620134a4 0355f1bb72d5ee5eafc26c00b8d03b41620134a4 chaitrali <chaitrali760@gmail.com> 1797171085 +0530	reset: moving to HEAD
+0355f1bb72d5ee5eafc26c00b8d03b41620134a4 0355f1bb72d5ee5eafc26c00b8d03b41620134a4 chaitrali <chaitrali760@gmail.com> 1797171099 +0530	checkout: moving from main to bugfix-branch
+0355f1bb72d5ee5eafc26c00b8d03b41620134a4 0355f1bb72d5ee5eafc26c00b8d03b41620134a4 chaitrali <chaitrali760@gmail.com> 1797171111 +0530	checkout: moving from bugfix-branch to main
